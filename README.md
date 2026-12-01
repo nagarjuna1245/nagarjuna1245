@@ -100,7 +100,7 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 | Project | What it is | Tech |
 |:--------|:-----------|:-----|
 | 🎮 [**Water Sort Puzzle Game**](https://github.com/nagarjuna1245/Water-sort-ReactJs-) | Interactive color sorting puzzle where you pour water between tubes | `React` `JavaScript` `CSS` |
-| 🛒 [**E-Commerce Website**](https://github.com/nagarjuna1245/E-Commerce-Website-React-Js-) | Online shopping site with product listing and cart | `React` `JavaScript` |
+| 🛒 [**NoteFlow**](https://github.com/nagarjuna1245/NoteFlow) | Note Flow – Smart Notes Management System | `Python` `Flask` `SqlLite`|
 | 🤖 [**Simple GPT**](https://github.com/nagarjuna1245/Simple-GPT) | Chatbot that answers questions using an AI model | `JavaScript` |
 
 </div>
