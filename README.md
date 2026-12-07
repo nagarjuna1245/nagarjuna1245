@@ -136,10 +136,6 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 <a href="https://github.com/nagarjuna1245/Water-sort-ReactJs-">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=Water-sort-ReactJs-&theme=tokyonight&hide_border=true" />
 </a>
-<br/>
-<a href="https://water-sort-reactjs-main.vercel.app/">
-<img src="https://img.shields.io/badge/🎮_Play_Game-Live_Demo-7c3aed?style=for-the-badge" />
-</a>
 </td>
 
 <td align="center" width="50%">
@@ -165,19 +161,9 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 | Project | What it is | Tech |
 |:--------|:-----------|:-----|
-| 🎮 **[Water Sort Puzzle Game](https://github.com/nagarjuna1245/Water-sort-ReactJs-)** | Interactive color sorting puzzle where you pour water between tubes | `React JS` `JavaScript` `CSS` |
-| 📄 **[ResumeFlow](https://github.com/nagarjuna1245/ResumeFlow)** | Resume-building application designed to help users create professional resumes | `React` `JavaScript` |
-| 🤖 **[Simple GPT](https://github.com/nagarjuna1245/Simple-GPT)** | Chatbot that answers questions using an AI model | `JavaScript` |
-
-<br/>
-
-### 🌐 Live Project
-
-<a href="https://water-sort-reactjs-main.vercel.app/">
-<img src="https://img.shields.io/badge/🚀_Water_Sort_Puzzle-Play_Now-7c3aed?style=for-the-badge" />
-</a>
-
-**[Open Water Sort Puzzle Game](https://water-sort-reactjs-main.vercel.app/)**
+| 🎮 [**Water Sort Puzzle Game**](https://github.com/nagarjuna1245/Water-sort-ReactJs-) | Interactive color sorting puzzle where you pour water between tubes | `React JS` `JavaScript` `CSS` |
+| 📄 [**ResumeFlow**](https://github.com/nagarjuna1245/ResumeFlow) | Resume-building application designed to help users create professional resumes | `React` `JavaScript` |
+| 🤖 [**Simple GPT**](https://github.com/nagarjuna1245/Simple-GPT) | Chatbot that answers questions using an AI model | `JavaScript` |
 
 </div>
 
