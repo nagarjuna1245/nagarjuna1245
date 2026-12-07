@@ -18,9 +18,11 @@
 <a href="https://www.linkedin.com/in/nagarjuna-kotha/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:nagarjunakotha378@gmail.com">
 <img src="https://img.shields.io/badge/Email-Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://github.com/nagarjuna1245">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -89,24 +91,28 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>Languages</b></td>
 <td align="center">
 <img src="https://skillicons.dev/icons?i=python,js&theme=dark" />
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>Database</b></td>
 <td align="center">
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>Tools & Deployment</b></td>
 <td align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" />
 </td>
 </tr>
+
 <tr>
 <td align="center"><b>AI Tools</b></td>
 <td align="center">
@@ -125,17 +131,21 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <table align="center">
 <tr>
+
 <td align="center" width="50%">
 <a href="https://github.com/nagarjuna1245/Water-sort-ReactJs-">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=Water-sort-ReactJs-&theme=tokyonight&hide_border=true" />
 </a>
 </td>
+
 <td align="center" width="50%">
-<a href="https://github.com/nagarjuna1245/E-Commerce-Website-React-Js-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=E-Commerce-Website-React-Js-&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/nagarjuna1245/ResumeFlow">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=ResumeFlow&theme=tokyonight&hide_border=true" />
 </a>
 </td>
+
 </tr>
+
 <tr>
 <td align="center" colspan="2">
 <a href="https://github.com/nagarjuna1245/Simple-GPT">
@@ -152,7 +162,7 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 | Project | What it is | Tech |
 |:--------|:-----------|:-----|
 | 🎮 [**Water Sort Puzzle Game**](https://github.com/nagarjuna1245/Water-sort-ReactJs-) | Interactive color sorting puzzle where you pour water between tubes | `React JS` `JavaScript` `CSS` |
-| 🛒 [**E-Commerce Website**](https://github.com/nagarjuna1245/E-Commerce-Website-React-Js-) | Online shopping site with product listing and cart | `React` `JavaScript` |
+| 📄 [**ResumeFlow**](https://github.com/nagarjuna1245/ResumeFlow) | Resume-building application designed to help users create professional resumes | `React` `JavaScript` |
 | 🤖 [**Simple GPT**](https://github.com/nagarjuna1245/Simple-GPT) | Chatbot that answers questions using an AI model | `JavaScript` |
 
 </div>
@@ -167,26 +177,31 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <table align="center">
 <tr>
+
 <td align="center" width="25%">
 <h3>🧱</h3>
 <b>Project-Driven</b><br/>
 <sub>I learn by building real, working projects</sub>
 </td>
+
 <td align="center" width="25%">
 <h3>⚛️</h3>
 <b>React Skills</b><br/>
 <sub>Component-based UIs with JavaScript</sub>
 </td>
+
 <td align="center" width="25%">
 <h3>🔀</h3>
 <b>Git Workflow</b><br/>
 <sub>Version control with Git and GitHub</sub>
 </td>
+
 <td align="center" width="25%">
 <h3>🌱</h3>
 <b>Fast Learner</b><br/>
 <sub>Always picking up new tools and concepts</sub>
 </td>
+
 </tr>
 </table>
 
@@ -245,6 +260,7 @@ If you're hiring or have a project idea, I'd love to hear from you.
 <a href="https://www.linkedin.com/in/nagarjuna-kotha/">
 <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:nagarjunakotha378@gmail.com">
 <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
