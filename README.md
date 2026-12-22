@@ -1,39 +1,50 @@
-
 <!-- ============================ BANNER ============================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,50:1e3a8a,100:7c3aed&height=260&section=header&text=Venkata%20Nagarjuna%20Kotha&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20React%20%C2%B7%20JavaScript%20%C2%B7%20SQL&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Venkata Nagarjuna Kotha - Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f2a,50:1e3a8a,100:7c3aed&height=260&section=header&text=Deepak%20Amal%20Winstar%20J&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%C2%B7%20ML%20%C2%B7%20IoT&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Deepak Amal Winstar J - Full Stack Developer" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=40&lines=Hi+%F0%9F%91%8B+I'm+Nagarjuna;B.Tech+CSE+Graduate+%7C+Class+of+2026;Building+with+React+%26+JavaScript;Open+to+Fresher+%26+Entry-level+Roles+%F0%9F%9A%80" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=40&lines=Hi+%F0%9F%91%8B+I'm+Deepak;B.E.+Computer+Science+Student;Full+Stack+Web+%26+Mobile+App+Builder;AI%2C+ML+%26+IoT+Innovator+%F0%9F%9A%80" alt="Typing animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open%20to-Work-2ea44f?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-2ea44f?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Role-Full%20Stack%20Developer-0e75b6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Location-India-orange?style=for-the-badge" />
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/nagarjuna-kotha/">
+<a href="https://www.linkedin.com/in/deepakamalwinstar/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:nagarjunakotha378@gmail.com">
-<img src="https://img.shields.io/badge/Email-Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:deepakamalwinstarj@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/nagarjuna1245">
+<a href="https://github.com/DeepakAmalWinstarJ">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://www.instagram.com/techwin.in/">
+<img src="https://img.shields.io/badge/Instagram-@techwin.in-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/deepakamalwinstarj/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://drive.google.com/file/d/1GY9lUeE9zneL9efZNbQOiWyH55UYrBXz/view?usp=sharing">
+<img src="https://img.shields.io/badge/Resume-View-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" />
+</a>
+
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,python,mysql,git,github,vercel,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,cpp,js,ts,react,spring,nodejs,mongodb,git,github&theme=dark" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=nagarjuna1245&label=Profile%20Views&color=0e75b6&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=deepakamalwinstarj&label=Profile%20Views&color=0e75b6&style=flat-square" />
 
 </div>
 
@@ -49,12 +60,12 @@
 
 | | |
 |:--|:--|
-| 🎯 **Role** | Full Stack Developer (Fresher / Entry-level) |
-| 🟢 **Availability** | Open to work |
-| 🎓 **Education** | B.Tech in Computer Science, Anurag Engineering College (2026) |
-| 🛠️ **Primary Stack** | React · JavaScript · HTML · CSS · Python · SQL |
-| 📍 **Location** | Hyderabad, India |
-| 📫 **Contact** | [LinkedIn](https://www.linkedin.com/in/nagarjuna-kotha/) · [Email](mailto:nagarjunakotha378@gmail.com) |
+| 🎯 **Role** | Full Stack Developer |
+| 🟢 **Availability** | Open to exciting new projects |
+| 🎓 **Education** | B.E. in Computer Science (Student) |
+| 🛠️ **Primary Stack** | Java · C++ · JavaScript · React · Spring Boot |
+| 📍 **Location** | India |
+| 📫 **Contact** | [LinkedIn](https://www.linkedin.com/in/deepakamalwinstar/) · [Email](mailto:deepakamalwinstarj@gmail.com) |
 
 </div>
 
@@ -68,11 +79,11 @@
 
 <div align="center">
 
-I'm a **Computer Science graduate** who learns by building.
+I'm a **Computer Science Engineering student** who turns ideas into working software.
 
-I create web applications with **React and JavaScript**, and I'm growing into a **Full Stack Developer** by learning backend development and databases.
+I build **scalable full-stack web platforms**, integrate **embedded IoT hardware**, and deploy **machine learning solutions** for real-world problems.
 
-I'm looking for a **fresher or entry-level role** where I can contribute, learn from experienced engineers, and grow with a team.
+*"I love turning random late-night thoughts into fully deployed production software!"*
 
 </div>
 
@@ -86,37 +97,35 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <table align="center">
 <tr>
-<td align="center" width="190"><b>Frontend</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
-</td>
+<td align="center" width="190"><b>Frontend & Mobile</b></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=html,css,react,angular,flutter,androidstudio,tailwind,bootstrap&theme=dark" /></td>
 </tr>
-
 <tr>
 <td align="center"><b>Languages</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=python,js&theme=dark" />
-</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts&theme=dark" /></td>
 </tr>
-
+<tr>
+<td align="center"><b>Backend & Cloud</b></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=spring,nodejs,express,firebase,aws&theme=dark" /></td>
+</tr>
 <tr>
 <td align="center"><b>Database</b></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" /></td>
+</tr>
+<tr>
+<td align="center"><b>AI & Data Science</b></td>
 <td align="center">
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" /><br/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
 </td>
 </tr>
-
 <tr>
-<td align="center"><b>Tools & Deployment</b></td>
+<td align="center"><b>Hardware & Tools</b></td>
 <td align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" />
-</td>
-</tr>
-
-<tr>
-<td align="center"><b>AI Tools</b></td>
-<td align="center">
-<img src="https://img.shields.io/badge/Claude-AI%20Assistant-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=arduino,git,github,postman,linux,figma&theme=dark" /><br/>
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
 </td>
 </tr>
 </table>
@@ -129,41 +138,17 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-<a href="https://github.com/nagarjuna1245/Water-sort-ReactJs-">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=Water-sort-ReactJs-&theme=tokyonight&hide_border=true" />
-</a>
-</td>
-
-<td align="center" width="50%">
-<a href="https://github.com/nagarjuna1245/ResumeFlow">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=ResumeFlow&theme=tokyonight&hide_border=true" />
-</a>
-</td>
-
-</tr>
-
-<tr>
-<td align="center" colspan="2">
-<a href="https://github.com/nagarjuna1245/Simple-GPT">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=nagarjuna1245&repo=Simple-GPT&theme=tokyonight&hide_border=true" />
-</a>
-</td>
-</tr>
-</table>
-
-<br/>
-
 <div align="center">
+
+<a href="https://opencore-mastitis-monitor.vercel.app/">
+<img src="https://img.shields.io/badge/OpenCore_Mastitis_Monitor-Live_Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<br/><br/>
 
 | Project | What it is | Tech |
 |:--------|:-----------|:-----|
-| 🎮 [**Water Sort Puzzle Game**](https://github.com/nagarjuna1245/Water-sort-ReactJs-) | Interactive color sorting puzzle where you pour water between tubes | `React JS` `JavaScript` `CSS` |
-| 📄 [**ResumeFlow**](https://github.com/nagarjuna1245/ResumeFlow) | Resume-building application designed to help users create professional resumes | `React` `JavaScript` |
-| 🤖 [**Simple GPT**](https://github.com/nagarjuna1245/Simple-GPT) | Chatbot that answers questions using an AI model | `JavaScript` |
+| 🔬 [**OpenCore Mastitis Monitor**](https://opencore-mastitis-monitor.vercel.app/) | Dairy health monitoring with early anomaly detection and real-time livestock welfare tracking | `IoT` `Web` `Anomaly Detection` |
 
 </div>
 
@@ -177,31 +162,10 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <table align="center">
 <tr>
-
-<td align="center" width="25%">
-<h3>🧱</h3>
-<b>Project-Driven</b><br/>
-<sub>I learn by building real, working projects</sub>
-</td>
-
-<td align="center" width="25%">
-<h3>⚛️</h3>
-<b>React Skills</b><br/>
-<sub>Component-based UIs with JavaScript</sub>
-</td>
-
-<td align="center" width="25%">
-<h3>🔀</h3>
-<b>Git Workflow</b><br/>
-<sub>Version control with Git and GitHub</sub>
-</td>
-
-<td align="center" width="25%">
-<h3>🌱</h3>
-<b>Fast Learner</b><br/>
-<sub>Always picking up new tools and concepts</sub>
-</td>
-
+<td align="center" width="25%"><h3>🧱</h3><b>Project-Driven</b><br/><sub>Turning ideas into deployed software</sub></td>
+<td align="center" width="25%"><h3>🌐</h3><b>Full Stack</b><br/><sub>Web and mobile applications</sub></td>
+<td align="center" width="25%"><h3>🤖</h3><b>AI & IoT</b><br/><sub>Machine learning and embedded hardware</sub></td>
+<td align="center" width="25%"><h3>📱</h3><b>Tech Creator</b><br/><sub>Coding guides at @techwin.in</sub></td>
 </tr>
 </table>
 
@@ -210,6 +174,7 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f2a,50:36BCF7,100:0b0f2a&height=2" width="100%" />
 
 <!-- ============================ CERTIFICATIONS ============================ -->
+<!-- Add your courses below, then remove these comment markers.
 
 <h2 align="center">📜 Certifications & Courses</h2>
 
@@ -217,7 +182,22 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 | Course | Focus |
 |:-------|:------|
-| 🌐 **Full Stack Developer** | HTML, CSS, JavaScript, React, Python, Django, DSA, SQL, Git and GitHub |
+| Course name | Topics covered |
+
+</div>
+-->
+
+<!-- ============================ CODING STATS ============================ -->
+
+<h2 align="center">📊 Coding Activity</h2>
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/deepakamalwinstarj?theme=dark&border=0&radius=12" width="480" alt="LeetCode stats" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakamalwinstarj&theme=tokyonight&hide_border=true" width="480" alt="GitHub streak" />
 
 </div>
 
@@ -231,13 +211,13 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <div align="center">
 
-✅ Build real projects with React and JavaScript
+✅ Build and deploy real-world projects
 
-🔄 Learning backend development and databases
+🔄 Deepening DSA and Spring Boot
 
-⬜ Land my first role as a **Full Stack Developer**
+🔄 Learning the React ecosystem and System Design
 
-⬜ Contribute to an open-source project
+⬜ Collaborate on open-source projects
 
 </div>
 
@@ -251,17 +231,17 @@ I'm looking for a **fresher or entry-level role** where I can contribute, learn 
 
 <div align="center">
 
-I'm open to **fresher and entry-level opportunities**.
+I'm open to **AI, Web and IoT collaborations**.
 
-If you're hiring or have a project idea, I'd love to hear from you.
+If you have a project idea or want to discuss system architecture, I'd love to hear from you.
 
 <br/>
 
-<a href="https://www.linkedin.com/in/nagarjuna-kotha/">
+<a href="https://www.linkedin.com/in/deepakamalwinstar/">
 <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:nagarjunakotha378@gmail.com">
+<a href="mailto:deepakamalwinstarj@gmail.com">
 <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
